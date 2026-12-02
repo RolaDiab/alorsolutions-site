@@ -9,8 +9,8 @@
   --card: #FFFFFF;
   --line: #E4E1DA;
   --err: #B3261E;
-  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-  --sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --serif: 'Archivo', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --sans: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -20,7 +20,7 @@ body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.7 var
 .wordmark { font: 600 17px var(--sans); letter-spacing: 6px; color: var(--gold); text-decoration: none; }
 .wrap { max-width: 760px; margin: 0 auto; padding: 40px max(16px, env(safe-area-inset-right, 0px)) 56px max(16px, env(safe-area-inset-left, 0px)); display: grid; gap: 28px; }
 .wrap.narrow { max-width: 640px; }
-h1, h2 { font-family: var(--serif); color: var(--blue); text-wrap: balance; margin: 0; font-weight: 600; letter-spacing: -0.005em; }
+h1, h2 { font-family: var(--serif); color: var(--blue); text-wrap: balance; margin: 0; font-weight: 800; letter-spacing: -0.02em; }
 h1 { font-size: clamp(30px, 5.5vw, 42px); line-height: 1.22; text-align: center; }
 h1 em { color: var(--gold-text); font-style: normal; }
 h2 { font-size: 26px; line-height: 1.3; }
