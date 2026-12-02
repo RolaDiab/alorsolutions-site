@@ -3,6 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // GitHub Pages paths are case-sensitive. Send /aidatafunding, /AIDATAFUNDING etc. to /AIdataFunding/.
+      (function () {
+        var p = location.pathname, m = p.match(/^\/aidatafunding(\/.*)?$/i);
+        if (m && p.indexOf("/AIdataFunding") !== 0) location.replace("/AIdataFunding" + (m[1] || "/") + location.search + location.hash);
+      })();
+    </script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <title>Alor Solutions | Executive Development & Leadership Strategy</title>
     <meta name="description" content="We help executives and teams perform at their highest level through leadership strategy, operational design, and strategic communications for market authority." />
@@ -27,8 +34,8 @@
         "description": "Executive development and leadership strategy for high-performing leaders and teams."
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-DdbEFvK7.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DIKOdbf3.css">
+    <script type="module" crossorigin src="/assets/index-DIHOdnfd.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BT8DMZ_o.css">
   </head>
 
   <body>
