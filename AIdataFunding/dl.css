@@ -1,8 +1,8 @@
 /* AI Data Funding pages. Alor Solutions brand, matching alorsolutions.com (src/index.css). */
 :root {
   --blue: #0F2544;      /* Alor navy */
-  --gold: #D9B562;      /* Alor gold, on navy */
-  --gold-text: #B08A33; /* classic gold, readable on cream */
+  --gold: #F2C75C;      /* gold on navy */
+  --gold-text: #12335C; /* text on cream: dark blue, muted gold is banned */
   --ink: #0F2544;
   --muted: #5B5B67;
   --page: #F6F3EF;      /* Alor cream */
